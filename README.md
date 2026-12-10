@@ -29,6 +29,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![implicit](https://img.shields.io/badge/Recommender-ALS-6f42c1?style=for-the-badge)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
@@ -40,7 +41,9 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🎯 [**Supervised ML projects**](https://github.com/knp42/supervised-ml-projects) | Heart disease, Titanic and wine quality classification, plus deployed fraud detection and recommender apps | scikit-learn · XGBoost · SHAP · FastAPI · Streamlit |
+| 🛡️ [**Credit card fraud detection**](https://github.com/knp42/credit-card-fraud-detection) | Real-time fraud detection on 0.17% positives: 85% recall, PR-AUC 0.84, SHAP explanations | XGBoost · SHAP · FastAPI · Streamlit |
+| 🛒 [**E-commerce recommender**](https://github.com/knp42/ecommerce-recommender) | Personalized product recommendations from purchase history (4,338 customers, 3,665 products) | implicit ALS · FastAPI · Streamlit |
+| 🎯 [**Supervised ML projects**](https://github.com/knp42/supervised-ml-projects) | Heart disease, Titanic and wine quality classification | scikit-learn · LogReg · Random Forest · SVM |
 | 🔍 [**Unsupervised ML projects**](https://github.com/knp42/unsupervised-ml-projects) | Customer segmentation, fraud anomaly detection, topic modeling on text | K-Means · Isolation Forest · TF-IDF · t-SNE |
 | 🍷 [**Wine quality & class imbalance**](https://github.com/knp42/wine_quality-ml-supervised-projects-) | In-depth study of why a model can look good overall yet fail on rare classes | Random Forest · SMOTE · GridSearchCV |
 | 📊 [**Sales dashboard**](https://github.com/knp42/Tableau-de-Bord-des-Ventes) | Interactive dashboard: revenue, KPIs, filters by city, CSV upload | Streamlit · Plotly |
