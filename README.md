@@ -5,6 +5,10 @@
   Turning data into decisions, and helping others build a career in data.
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/paulareine-kenfack-nguimfack-8b5266278/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
 ---
 
 ### 🙋‍♀️ About me
@@ -58,4 +62,10 @@
 
 ---
 
-<p align="center"><i>Feel free to explore my repositories, and reach out if you'd like to collaborate!</i></p>
+### 🤝 Let's connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/paulareine-kenfack-nguimfack-8b5266278/"><img src="https://img.shields.io/badge/LinkedIn-Paulareine%20Kenfack%20Nguimfack-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
+<p align="center"><i>Feel free to explore my repositories, and reach out on LinkedIn if you'd like to collaborate!</i></p>
